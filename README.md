@@ -1,2 +1,2 @@
-# veillehub-poo
-VeilleHub fonctionne : sujets, apprenants, présentations et statistiques. Mais son code est difficile à faire évoluer : le SQL est mélangé au HTML, les données sont des tableaux ($sujet['titre']) dont personne ne vérifie les clés, et le même code est copié dans plusieurs pages.
+# VeilleHub
+Chaque matin à 09:15, un apprenant présente une veille. Aujourd'hui, les sujets, les passages et les notes sont éparpillés entre un tableau blanc et des messages. L'équipe pédagogique veut VeilleHub : une application web pour gérer les sujets, les apprenants et les présentations, avec une page de statistiques
