@@ -1,6 +1,8 @@
 <?php
 
-require "config/db.php";
+require __DIR__ . '/config/db.php';
+$db = new Database();
+$pdo =  $db->getConnection();
 
 $sql = "SELECT COUNT(*) FROM apprenants";
 $nb_apprenants = $pdo->query($sql)->fetchColumn();
